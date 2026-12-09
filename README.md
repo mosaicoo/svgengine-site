@@ -59,4 +59,4 @@ Issues and pull requests are welcome. Commit messages follow
 
 ## License
 
-Licensed under the [Apache License 2.0](LICENSE).
+Licensed under the [MIT License](LICENSE).

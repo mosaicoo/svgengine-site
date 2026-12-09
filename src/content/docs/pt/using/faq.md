@@ -5,7 +5,7 @@ description: Perguntas frequentes sobre o svg-engine.
 
 ## O svg-engine é open source?
 
-Sim. É licenciado sob **Apache-2.0**, desenvolvido no
+Sim. É licenciado sob **MIT**, desenvolvido no
 [GitHub](https://github.com/mosaicoo/svg-engine) e publicado no npm como
 [`@mosaicoo/svg-engine`](https://www.npmjs.com/package/@mosaicoo/svg-engine).
 
