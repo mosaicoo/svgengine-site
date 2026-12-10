@@ -3,7 +3,7 @@ title: Contribuir
 description: Cómo contribuir a la librería svg-engine.
 ---
 
-svg-engine es **open source** (Apache-2.0) y las contribuciones son bienvenidas —
+svg-engine es **open source** (MIT) y las contribuciones son bienvenidas —
 código, plugins, reportes de bugs, documentación y traducciones.
 
 > Esta página trata de contribuir a la **librería**. El repositorio es
